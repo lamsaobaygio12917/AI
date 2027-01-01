@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10111a">
+  <title>VisionAI Studio</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#"><span class="brand-mark">V</span><span>VisionAI <small>STUDIO</small></span></a>
+      <div class="workspace-label">WORKSPACE</div>
+      <nav id="navigation">
+        <a class="nav-item active" href="#dashboard" data-page="Dashboard"><span>⌂</span> Dashboard</a>
+        <a class="nav-item" href="#image" data-page="Image Studio"><span>▧</span> Image Studio</a>
+        <a class="nav-item" href="#video" data-page="Video Studio"><span>▷</span> Video Studio</a>
+        <a class="nav-item" href="#editor" data-page="Creative Editor"><span>✎</span> Creative Editor</a>
+        <a class="nav-item" href="#voice" data-page="AI Voice"><span>♫</span> AI Voice</a>
+        <a class="nav-item" href="#story" data-page="Story Studio"><span>▤</span> Story Studio</a>
+        <a class="nav-item" href="#character" data-page="Character Lab"><span>♙</span> Character Lab</a>
+        <a class="nav-item" href="#swap" data-page="Character Swap"><span>⇄</span> Character Swap</a>
+        <a class="nav-item" href="#3d" data-page="3D Studio"><span>◇</span> 3D Studio</a>
+        <div class="workspace-label lower">LIBRARY</div>
+        <a class="nav-item" href="#library" data-page="My Library"><span>▣</span> My Library</a>
+        <a class="nav-item" href="#models" data-page="AI Models"><span>◈</span> AI Models</a>
+      </nav>
+      <div class="sidebar-bottom"><a class="nav-item" href="#settings" data-page="Settings"><span>⚙</span> Settings</a><div class="profile"><div class="avatar">V</div><div><b>My Workspace</b><small>Personal studio</small></div><span class="dots">···</span></div></div>
+    </aside>
+    <main class="main">
+      <header class="topbar"><button class="menu-btn" id="menuBtn" aria-label="Mở menu">☰</button><div class="crumb">Workspace <span>/</span> <b id="crumbTitle">Dashboard</b></div><div class="top-actions"><span class="status"><i></i> Free workspace</span><button class="theme-btn" id="themeBtn">☼ <span>Light mode</span></button></div></header>
+      <section class="content">
+        <div class="welcome"><div><div class="eyebrow">YOUR CREATIVE SPACE</div><h1 id="pageTitle">Good evening, Creator <span>✦</span></h1><p>Bring your ideas to life with one creative workspace.</p></div><div class="date-pill">✧ &nbsp; VisionAI Studio</div></div>
+        <div class="hero">
+          <div class="hero-copy"><div class="hero-tag">✦ &nbsp; YOUR AI CREATIVE WORKSPACE</div><h2>Imagine more.<br><em>Create beyond.</em></h2><p>One place for your images, videos, stories and characters. Your next idea starts here.</p><button class="primary-btn" id="exploreBtn">Explore studio <span>→</span></button></div>
+          <div class="hero-art"><div class="orb orb-one"></div><div class="orb orb-two"></div><div class="glass-card card-a"><span>✧</span><b>Dream it</b><small>Turn ideas into visuals</small></div><div class="glass-card card-b"><span>◈</span><b>Make it real</b><small>Build your own universe</small></div><div class="spark s1">✦</div><div class="spark s2">✧</div></div>
+        </div>
+        <div class="section-heading"><div><h2>Creative tools</h2><p>Choose a workspace and start exploring.</p></div><span class="muted">12 tools available</span></div>
+        <div class="tool-grid">
+          <button class="tool-card" data-tool="Image Studio"><div class="tool-icon purple">▧</div><b>Image Studio</b><p>Create and refine visual concepts.</p><span class="tool-arrow">↗</span></button>
+          <button class="tool-card" data-tool="Video Studio"><div class="tool-icon blue">▷</div><b>Video Studio</b><p>Plan cinematic video ideas.</p><span class="tool-arrow">↗</span></button>
+          <button class="tool-card" data-tool="AI Voice"><div class="tool-icon orange">♫</div><b>AI Voice</b><p>Explore narration and voice styles.</p><span class="tool-arrow">↗</span></button>
+          <button class="tool-card" data-tool="Story Studio"><div class="tool-icon pink">▤</div><b>Story Studio</b><p>Shape stories and creative worlds.</p><span class="tool-arrow">↗</span></button>
+          <button class="tool-card" data-tool="Character Lab"><div class="tool-icon green">♙</div><b>Character Lab</b><p>Design a character concept.</p><span class="tool-arrow">↗</span></button>
+          <button class="tool-card" data-tool="3D Studio"><div class="tool-icon violet">◇</div><b>3D Studio</b><p>Explore three-dimensional design.</p><span class="tool-arrow">↗</span></button>
+        </div>
+        <div class="bottom-grid"><div class="panel"><div class="panel-head"><div><h3>Recent projects</h3><p>Your creative work will appear here.</p></div><span class="muted">View all →</span></div><div class="empty-state"><div class="empty-icon">✧</div><b>No projects yet</b><span>Your future creations will be collected here.</span></div></div><div class="panel tip"><div class="tip-icon">✦</div><div class="eyebrow">CREATOR TIP</div><h3>Start with a simple idea.</h3><p>Write down the mood, subject and style you want to explore. A clear brief makes a great starting point.</p></div></div>
+        <footer>VisionAI Studio <span>•</span> Frontend preview · AI services are not connected yet</footer>
+      </section>
+    </main>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>
